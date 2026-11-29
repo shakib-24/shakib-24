@@ -46,7 +46,10 @@ I'm interested in integrating AI-assisted workflows across the development lifec
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-_No recent public activity was found._
+- Nov 29, 2026: merged pull request [#2](https://github.com/shakib-24/jashokai-globaltech) in [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
+- Nov 29, 2026: opened pull request [#2](https://github.com/shakib-24/jashokai-globaltech) in [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
+- Nov 28, 2026: merged pull request [#1](https://github.com/shakib-24/jashokai-globaltech) in [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
+- Nov 28, 2026: opened pull request [#1](https://github.com/shakib-24/jashokai-globaltech) in [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
 <!-- AUTO:ACTIVITY:END -->
 
 ## GitHub Stats
