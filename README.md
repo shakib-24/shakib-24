@@ -47,8 +47,6 @@ I'm interested in integrating AI-assisted workflows across the development lifec
 
 <!-- AUTO:ACTIVITY:START -->
 - Dec 6, 2026: pushed 1 commit to [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
-- Nov 28, 2026: created a branch in [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
-- Nov 29, 2026: pushed 1 commit to [shakib-24/jashokai-globaltech](https://github.com/shakib-24/jashokai-globaltech).
 <!-- AUTO:ACTIVITY:END -->
 
 ## GitHub Stats
